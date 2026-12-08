@@ -184,7 +184,7 @@ As **President of DEVS REC**, I help lead a community of **2,500+ tech enthusias
 </picture>
 -->
 
-<sub>Updated 08 Dec 2026, 02:16 UTC · Scheduled every 6 hours · <a href="https://github.com/Gokulakrishnan610/Gokulakrishnan610/actions/workflows/profile-refresh.yml">Refresh workflow ↗</a></sub>
+<sub>Updated 08 Dec 2026, 18:44 UTC · Scheduled every 6 hours · <a href="https://github.com/Gokulakrishnan610/Gokulakrishnan610/actions/workflows/profile-refresh.yml">Refresh workflow ↗</a></sub>
 
 <details>
 <summary>Activity details & how the profile updates</summary>
@@ -196,10 +196,10 @@ As **President of DEVS REC**, I help lead a community of **2,500+ tech enthusias
 **Recent public activity**
 
 - 2026-12-07 · Pushed code to [Gokulakrishnan610/MyPet-Apple](https://github.com/Gokulakrishnan610/MyPet-Apple)
+- 2026-12-06 · Pushed code to [Gokulakrishnan610/MyPet-Cross](https://github.com/Gokulakrishnan610/MyPet-Cross)
 - 2026-12-06 · Pushed code to [Gokulakrishnan610/MyPet-Apple](https://github.com/Gokulakrishnan610/MyPet-Apple)
 - 2026-12-05 · Pushed code to [Gokulakrishnan610/MyPet-Apple](https://github.com/Gokulakrishnan610/MyPet-Apple)
 - 2026-12-05 · Pushed code to [Gokulakrishnan610/MyPet-Cross](https://github.com/Gokulakrishnan610/MyPet-Cross)
-- 2026-11-30 · Pushed code to [Gokulakrishnan610/MyPet-Cross](https://github.com/Gokulakrishnan610/MyPet-Cross)
 
 GitHub schedules and image caches can delay updates. [How this works](./docs/automation.md)
 
