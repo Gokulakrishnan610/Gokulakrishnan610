@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
 <title id="title">GitHub statistics</title>
-<desc id="desc">52 public non-fork repositories, 64 stars received across those repositories, and 6 followers. 1165 contributions in the returned calendar. Language mix counts each repository&#x27;s primary language once; it does not measure code volume or proficiency.</desc>
+<desc id="desc">54 public non-fork repositories, 64 stars received across those repositories, and 6 followers. 1180 contributions in the returned calendar. Language mix counts each repository&#x27;s primary language once; it does not measure code volume or proficiency.</desc>
 <defs>
 <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11172a"/><stop offset=".55" stop-color="#070914"/><stop offset="1" stop-color="#141027"/></linearGradient>
 <linearGradient id="rainbow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#49e39b"/><stop offset=".2" stop-color="#ffd84d"/><stop offset=".42" stop-color="#ff7a45"/><stop offset=".62" stop-color="#ff5ca8"/><stop offset=".82" stop-color="#a56eff"/><stop offset="1" stop-color="#45d9ff"/></linearGradient>
@@ -15,7 +15,7 @@
 <rect x="44" y="108" width="254" height="118" rx="13" fill="#101527" stroke="#28324d"/>
 <rect x="44" y="108" width="254" height="5" rx="2.5" fill="#45d9ff"/>
 <rect class="scan" x="54" y="111" width="44" height="2" fill="#f4f7ff" opacity=".9"/>
-<text x="64" y="173" fill="#f4f7ff" font-size="53" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="750" letter-spacing="-2">52</text>
+<text x="64" y="173" fill="#f4f7ff" font-size="53" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="750" letter-spacing="-2">54</text>
 <text x="64" y="207" fill="#45d9ff" font-size="15" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="650" letter-spacing=".8">PUBLIC REPOSITORIES</text>
 </g>
 <g class="enter" style="animation-delay:-0.35s">
@@ -36,42 +36,42 @@
 <rect x="878" y="108" width="254" height="118" rx="13" fill="#101527" stroke="#28324d"/>
 <rect x="878" y="108" width="254" height="5" rx="2.5" fill="#ffd84d"/>
 <rect class="scan" x="888" y="111" width="44" height="2" fill="#f4f7ff" opacity=".9"/>
-<text x="898" y="173" fill="#f4f7ff" font-size="53" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="750" letter-spacing="-2">1,165</text>
+<text x="898" y="173" fill="#f4f7ff" font-size="53" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="750" letter-spacing="-2">1,180</text>
 <text x="898" y="207" fill="#ffd84d" font-size="15" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="650" letter-spacing=".8">CONTRIBUTIONS</text>
 </g>
 <rect x="44" y="252" width="688" height="306" rx="15" fill="#0d1221" stroke="#293451"/>
 <text x="70" y="293" fill="#f4f7ff" font-size="23" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="650" >Language constellation</text>
 <text x="706" y="293" fill="#a9b2c7" font-size="13" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="500" text-anchor="end" letter-spacing=".8">PRIMARY LANGUAGE · REPOSITORY COUNT</text>
 <circle cx="197" cy="414" r="52" fill="none" stroke="#28324d" stroke-width="22"/>
-<circle cx="197" cy="414" r="52" fill="none" stroke="#45d9ff" stroke-width="22" stroke-linecap="round" stroke-dasharray="102.82 223.91" stroke-dashoffset="-0.00" transform="rotate(-90 197 414)">
-<animate attributeName="stroke-dasharray" values="0 326.73;102.82 223.91;102.82 223.91" keyTimes="0;.22;1" dur="7s" repeatCount="indefinite"/>
+<circle cx="197" cy="414" r="52" fill="none" stroke="#45d9ff" stroke-width="22" stroke-linecap="round" stroke-dasharray="110.96 215.77" stroke-dashoffset="-0.00" transform="rotate(-90 197 414)">
+<animate attributeName="stroke-dasharray" values="0 326.73;110.96 215.77;110.96 215.77" keyTimes="0;.22;1" dur="7s" repeatCount="indefinite"/>
 </circle>
-<circle cx="197" cy="414" r="52" fill="none" stroke="#4b72ff" stroke-width="22" stroke-linecap="round" stroke-dasharray="83.97 242.76" stroke-dashoffset="-106.82" transform="rotate(-90 197 414)">
-<animate attributeName="stroke-dasharray" values="0 326.73;83.97 242.76;83.97 242.76" keyTimes="0;.22;1" dur="7s" repeatCount="indefinite"/>
+<circle cx="197" cy="414" r="52" fill="none" stroke="#4b72ff" stroke-width="22" stroke-linecap="round" stroke-dasharray="80.71 246.02" stroke-dashoffset="-114.96" transform="rotate(-90 197 414)">
+<animate attributeName="stroke-dasharray" values="0 326.73;80.71 246.02;80.71 246.02" keyTimes="0;.22;1" dur="7s" repeatCount="indefinite"/>
 </circle>
-<circle cx="197" cy="414" r="52" fill="none" stroke="#64718c" stroke-width="22" stroke-linecap="round" stroke-dasharray="71.40 255.33" stroke-dashoffset="-194.78" transform="rotate(-90 197 414)">
-<animate attributeName="stroke-dasharray" values="0 326.73;71.40 255.33;71.40 255.33" keyTimes="0;.22;1" dur="7s" repeatCount="indefinite"/>
+<circle cx="197" cy="414" r="52" fill="none" stroke="#64718c" stroke-width="22" stroke-linecap="round" stroke-dasharray="68.61 258.12" stroke-dashoffset="-199.67" transform="rotate(-90 197 414)">
+<animate attributeName="stroke-dasharray" values="0 326.73;68.61 258.12;68.61 258.12" keyTimes="0;.22;1" dur="7s" repeatCount="indefinite"/>
 </circle>
-<circle cx="197" cy="414" r="52" fill="none" stroke="#ff6542" stroke-width="22" stroke-linecap="round" stroke-dasharray="8.57 318.16" stroke-dashoffset="-270.18" transform="rotate(-90 197 414)">
-<animate attributeName="stroke-dasharray" values="0 326.73;8.57 318.16;8.57 318.16" keyTimes="0;.22;1" dur="7s" repeatCount="indefinite"/>
+<circle cx="197" cy="414" r="52" fill="none" stroke="#ff6542" stroke-width="22" stroke-linecap="round" stroke-dasharray="8.10 318.63" stroke-dashoffset="-272.28" transform="rotate(-90 197 414)">
+<animate attributeName="stroke-dasharray" values="0 326.73;8.10 318.63;8.10 318.63" keyTimes="0;.22;1" dur="7s" repeatCount="indefinite"/>
 </circle>
-<circle cx="197" cy="414" r="52" fill="none" stroke="#aab7cf" stroke-width="22" stroke-linecap="round" stroke-dasharray="2.28 324.45" stroke-dashoffset="-282.75" transform="rotate(-90 197 414)">
-<animate attributeName="stroke-dasharray" values="0 326.73;2.28 324.45;2.28 324.45" keyTimes="0;.22;1" dur="7s" repeatCount="indefinite"/>
+<circle cx="197" cy="414" r="52" fill="none" stroke="#aab7cf" stroke-width="22" stroke-linecap="round" stroke-dasharray="2.05 324.68" stroke-dashoffset="-284.38" transform="rotate(-90 197 414)">
+<animate attributeName="stroke-dasharray" values="0 326.73;2.05 324.68;2.05 324.68" keyTimes="0;.22;1" dur="7s" repeatCount="indefinite"/>
 </circle>
-<circle cx="197" cy="414" r="52" fill="none" stroke="#8b95aa" stroke-width="22" stroke-linecap="round" stroke-dasharray="33.70 293.03" stroke-dashoffset="-289.03" transform="rotate(-90 197 414)">
-<animate attributeName="stroke-dasharray" values="0 326.73;33.70 293.03;33.70 293.03" keyTimes="0;.22;1" dur="7s" repeatCount="indefinite"/>
+<circle cx="197" cy="414" r="52" fill="none" stroke="#8b95aa" stroke-width="22" stroke-linecap="round" stroke-dasharray="32.30 294.43" stroke-dashoffset="-290.43" transform="rotate(-90 197 414)">
+<animate attributeName="stroke-dasharray" values="0 326.73;32.30 294.43;32.30 294.43" keyTimes="0;.22;1" dur="7s" repeatCount="indefinite"/>
 </circle>
-<text x="197" y="409" fill="#f4f7ff" font-size="33" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="750" text-anchor="middle">52</text>
+<text x="197" y="409" fill="#f4f7ff" font-size="33" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="750" text-anchor="middle">54</text>
 <text x="197" y="438" fill="#a9b2c7" font-size="13" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="650" text-anchor="middle" letter-spacing="1">REPOS</text>
 <circle class="pulse" cx="310" cy="343" r="6" fill="#45d9ff" style="animation-delay:-0.0s"/>
 <text x="327" y="350" fill="#f4f7ff" font-size="18" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="550" >Python</text>
-<text x="327" y="373" fill="#a9b2c7" font-size="14" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="400" >17 repos · 33%</text>
+<text x="327" y="373" fill="#a9b2c7" font-size="14" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="400" >19 repos · 35%</text>
 <circle class="pulse" cx="515" cy="343" r="6" fill="#4b72ff" style="animation-delay:-0.4s"/>
 <text x="532" y="350" fill="#f4f7ff" font-size="18" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="550" >TypeScript</text>
-<text x="532" y="373" fill="#a9b2c7" font-size="14" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="400" >14 repos · 27%</text>
+<text x="532" y="373" fill="#a9b2c7" font-size="14" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="400" >14 repos · 26%</text>
 <circle class="pulse" cx="310" cy="404" r="6" fill="#64718c" style="animation-delay:-0.8s"/>
 <text x="327" y="411" fill="#f4f7ff" font-size="18" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="550" >Unspecified</text>
-<text x="327" y="434" fill="#a9b2c7" font-size="14" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="400" >12 repos · 23%</text>
+<text x="327" y="434" fill="#a9b2c7" font-size="14" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="400" >12 repos · 22%</text>
 <circle class="pulse" cx="515" cy="404" r="6" fill="#ff6542" style="animation-delay:-1.2000000000000002s"/>
 <text x="532" y="411" fill="#f4f7ff" font-size="18" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="550" >HTML</text>
 <text x="532" y="434" fill="#a9b2c7" font-size="14" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="400" >2 repos · 4%</text>
@@ -80,7 +80,7 @@
 <text x="327" y="495" fill="#a9b2c7" font-size="14" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="400" >1 repos · 2%</text>
 <circle class="pulse" cx="515" cy="465" r="6" fill="#8b95aa" style="animation-delay:-2.0s"/>
 <text x="532" y="472" fill="#f4f7ff" font-size="18" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="550" >Other</text>
-<text x="532" y="495" fill="#a9b2c7" font-size="14" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="400" >6 repos · 12%</text>
+<text x="532" y="495" fill="#a9b2c7" font-size="14" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="400" >6 repos · 11%</text>
 <rect x="756" y="252" width="400" height="306" rx="15" fill="#0d1221" stroke="#293451"/>
 <text x="782" y="293" fill="#f4f7ff" font-size="23" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-weight="650" >Contribution rhythm</text>
 <circle cx="882" cy="405" r="61" fill="none" stroke="#28324d" stroke-width="12"/>
